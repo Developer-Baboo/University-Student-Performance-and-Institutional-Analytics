@@ -1,0 +1,55 @@
+Original records: 31
+
+Missing values:
+ student_id      0
+student_name    0
+gender          0
+department      0
+semester        0
+marks           1
+dtype: int64
+
+Duplicate rows: 1
+
+--- UNIVERSITY SUMMARY ---
+Total students: 30
+Average marks: 68.7
+Passed: 24
+Failed: 6
+Pass percentage: 80.0 %
+
+--- DEPARTMENT REPORT ---
+             department  total_students  average_marks  passed  failed  pass_percentage
+Business Administration               9          65.89       7       2            77.78
+       Computer Science              11          69.18       9       2            81.82
+ Information Technology              10          70.70       8       2            80.00
+
+--- SEMESTER REPORT ---
+ semester  total_students  average_marks
+        1               7          68.00
+        2               8          71.50
+        3               8          66.75
+        4               7          68.43
+
+--- STUDENTS NEEDING ACADEMIC SUPPORT ---
+ student_id student_name              department  semester  marks
+       1003        Ahmed        Computer Science         1   45.0
+       1007        Bilal Business Administration         1   38.0
+       1011        Hamza  Information Technology         3   49.0
+       1015        Fahad        Computer Science         3   31.0
+       1022         Anum Business Administration         4   43.0
+       1029         Saad  Information Technology         4   40.0
+
+Analysis complete. Output CSV files have been created.
+
+ERRORS:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
